@@ -178,3 +178,7 @@ docs/assets/             # Proje görselleri ve tasarım varlıkları
 <sub>Made with ❤️ for TEKNOFEST 2026 · DeepMine AI Ecosystem</sub>
 
 </div>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
