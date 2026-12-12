@@ -1,3 +1,7 @@
+<!-- TEKNOFEST-REPOSITORY-NAME:START -->
+> **Canonical repository:** `teknofest-maden-teknolojileri-madengozu`
+<!-- TEKNOFEST-REPOSITORY-NAME:END -->
+
 <p align="center">
   <a href="https://www.teknofest.org/">
     <img src="https://img.shields.io/badge/TEKNOFEST_PROJECT-ARAT_DYNAMICS-0B3D91?style=for-the-badge" alt="TEKNOFEST Project by Arat Dynamics" />
@@ -128,8 +132,8 @@ $$\vec{F}_{total} = -\nabla \left( U_{attractive}(q) + U_{repulsive}(q) \right)$
 ### Kurulum ve Derleme
 ```bash
 # Repo'yu klonla
-git clone https://github.com/bahattinyunus/teknofest_maden_teknolojileri.git
-cd teknofest_maden_teknolojileri
+git clone https://github.com/bahattinyunus/teknofest-maden-teknolojileri-madengozu.git
+cd teknofest-maden-teknolojileri-madengozu
 
 # Bağımlılıkları yükle
 pip install -r requirements.txt
@@ -142,7 +146,7 @@ source install/setup.bash
 ### Sistemi Başlat
 ```bash
 # Tüm 11 modülü ve görsel dashboard'u tek komutla başlat
-ros2 launch teknofest_maden_teknolojileri deepmine_system_launch.py
+ros2 launch teknofest-maden-teknolojileri-madengozu deepmine_system_launch.py
 ```
 
 ---
