@@ -10,9 +10,9 @@
 
 <div align="center">
 
-![DeepMine AI Banner](docs/assets/banner.png)
+![MADEN GÖZÜ AI Banner](docs/assets/banner.png)
 
-# ⛏️ DeepMine AI
+# ⛏️ MADEN GÖZÜ AI
 
 ### GPS-Free Otonom Navigasyon | Hibrit GPR-NN Rezerv Tahmini | Akıllı İSG Ekosistemi
 
@@ -38,7 +38,7 @@
 
 ## 🌍 Proje Vizyonu
 
-**DeepMine AI**, yeraltı maden işletmelerinin en kritik sorunları olan **GPS sinyal yoksunluğu**, **operasyonel belirsizlik** ve **iş kazası risklerini** tek bir akıllı ekosistemle çözmek için geliştirilmiştir. 
+**MADEN GÖZÜ AI**, yeraltı maden işletmelerinin en kritik sorunları olan **GPS sinyal yoksunluğu**, **operasyonel belirsizlik** ve **iş kazası risklerini** tek bir akıllı ekosistemle çözmek için geliştirilmiştir. 
 
 Proje, madeni sadece bir çalışma alanı olarak değil; her bir santimetresi haritalanmış, her bir personeli koruma altına alınmış ve her bir cevher verisi yapay zeka ile optimize edilmiş yaşayan bir dijital organizmaya dönüştürür.
 
@@ -46,7 +46,7 @@ Proje, madeni sadece bir çalışma alanı olarak değil; her bir santimetresi h
 
 ## 🏗️ Sistem Mimarisi
 
-DeepMine AI, **ROS 2 Humble** altyapısı üzerinde modüler ve senkronize çalışan 11 farklı düğümden oluşur.
+MADEN GÖZÜ AI, **ROS 2 Humble** altyapısı üzerinde modüler ve senkronize çalışan 11 farklı düğümden oluşur.
 
 ```mermaid
 graph TD
@@ -75,9 +75,9 @@ graph TD
 
 ## ✅ TEKNOFEST 2026 Uyumluluk Matrisi
 
-DeepMine AI, yarışma şartnamesindeki **Tema 4.2** gereksinimlerini %100 oranında karşılayacak şekilde valide edilmiştir:
+MADEN GÖZÜ AI, yarışma şartnamesindeki **Tema 4.2** gereksinimlerini %100 oranında karşılayacak şekilde valide edilmiştir:
 
-| Madde | Şartname Gereksinimi | DeepMine AI Çözümü | Modül Yolu |
+| Madde | Şartname Gereksinimi | MADEN GÖZÜ AI Çözümü | Modül Yolu |
 |:---:|:---|:---|:---|
 | **4.2.1** | Otonom Navigasyon ve İnsansız Araçlar | LiDAR SLAM + RRT* + APF Reaktif Katman | `src/autonomous_nav/` |
 | **4.2.2** | Yapay Zeka Destekli Arama ve Planlama | Hibrit GPR-NN Rezerv Tahmini & OMP | `src/ai_models/` |
@@ -185,7 +185,7 @@ docs/assets/             # Proje görselleri ve tasarım varlıkları
 
 <br/>
 
-<sub>Made with ❤️ for TEKNOFEST 2026 · DeepMine AI Ecosystem</sub>
+<sub>Made with ❤️ for TEKNOFEST 2026 · MADEN GÖZÜ AI Ecosystem</sub>
 
 </div>
 
